@@ -22,8 +22,7 @@ public class LoginTest {
         // Print page title
         System.out.println(driver.getTitle());
 
-        // Close browser
-        driver.quit();
+
 
     }
 }
