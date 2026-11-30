@@ -22,7 +22,8 @@ public class LoginTest {
         // Print page title
         System.out.println(driver.getTitle());
 
-        //raising PR request understanding
+        driver.manage().window().maximize();
+        driver.get("https://rahulshettyacademy.com/client");
 
 
 
