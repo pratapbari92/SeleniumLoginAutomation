@@ -1,7 +1,10 @@
 import io.github.bonigarcia.wdm.WebDriverManager;
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.Test;
+import java.time.Duration;
+
 
 public class LoginTest {
     @Test
@@ -34,6 +37,10 @@ public class LoginTest {
         driver.findElement(By.cssSelector("input[id='userEmail']")).sendKeys("pratapbari0209@gmail.com");
         driver.findElement(By.cssSelector("input[id='userPassword']")).sendKeys("Pratap@123");
         driver.findElement(By.cssSelector("input[id='login']")).click();
+        //clicking on signout button
+        driver.findElement(By.xpath("(//button[normalize-space()='Sign Out'])[1]")).click();
+
+
 
 
 
